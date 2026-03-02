@@ -1,0 +1,24 @@
+[2026-03-02 15:02:41] [Prueba1_ProductoInexistente] Iniciando prueba: Intentar agregar un producto con URL inexistente
+[2026-03-02 15:02:43] [Prueba1_ProductoInexistente] Navegando a URL de producto inexistente: https://www.demoblaze.com/prod.html?idp_=9999
+[2026-03-02 15:02:44] [Prueba1_ProductoInexistente] Screenshot guardado: screenshots\Prueba1_ProductoInexistente_01_pagina_cargada.png
+[2026-03-02 15:02:44] [Prueba1_ProductoInexistente] Botón 'Add to cart' encontrado — estado inesperado para producto inexistente
+[2026-03-02 15:02:49] [Prueba1_ProductoInexistente] Elemento de nombre de producto no encontrado
+[2026-03-02 15:02:50] [Prueba1_ProductoInexistente] Screenshot guardado: screenshots\Prueba1_ProductoInexistente_02_resultado_final.png
+[2026-03-02 15:02:50] [Prueba1_ProductoInexistente] Resultado: producto inexistente correctamente no cargado = true
+[2026-03-02 15:08:23] [Prueba1_ProductoInexistente] Iniciando prueba: Intentar agregar un producto con URL inexistente
+[2026-03-02 15:08:26] [Prueba1_ProductoInexistente] Navegando a URL de producto inexistente: https://www.demoblaze.com/prod.html?idp_=9999
+[2026-03-02 15:08:27] [Prueba1_ProductoInexistente] Screenshot guardado: screenshots\Prueba1_ProductoInexistente_01_pagina_cargada.png
+[2026-03-02 15:08:29] [Prueba1_ProductoInexistente] Nombre del producto encontrado: 'undefined'
+[2026-03-02 15:08:29] [Prueba1_ProductoInexistente] Boton 'Add to cart' encontrado — estado inesperado para producto inexistente
+[2026-03-02 15:08:29] [Prueba1_ProductoInexistente] Screenshot guardado: screenshots\Prueba1_ProductoInexistente_02_resultado_final.png
+[2026-03-02 15:08:29] [Prueba1_ProductoInexistente] Resultado: producto inexistente correctamente no cargado = false
+[2026-03-02 15:11:46] [Prueba1_ProductoInexistente] Iniciando prueba: Intentar agregar un producto con ID inexistente (9999)
+[2026-03-02 15:11:50] [Prueba1_ProductoInexistente] Navegando a URL de producto inexistente: https://www.demoblaze.com/prod.html?idp_=9999
+[2026-03-02 15:11:53] [Prueba1_ProductoInexistente] Screenshot guardado: screenshots\Prueba1_ProductoInexistente_01_pagina_cargada.png
+[2026-03-02 15:11:53] [Prueba1_ProductoInexistente] Texto en campo nombre del producto: 'undefined'
+[2026-03-02 15:11:53] [Prueba1_ProductoInexistente] Nombre indica producto inexistente: true (valor='undefined')
+[2026-03-02 15:11:53] [Prueba1_ProductoInexistente] Boton 'Add to cart' presente — haciendo clic para verificar manejo de alerta
+[2026-03-02 15:11:54] [Prueba1_ProductoInexistente] Screenshot guardado: screenshots\Prueba1_ProductoInexistente_02_antes_de_clic.png
+[2026-03-02 15:11:54] [Prueba1_ProductoInexistente] Alerta detectada al intentar agregar producto invalido: 'Product added'
+[2026-03-02 15:11:55] [Prueba1_ProductoInexistente] Screenshot guardado: screenshots\Prueba1_ProductoInexistente_03_resultado_final.png
+[2026-03-02 15:11:55] [Prueba1_ProductoInexistente] Resultado prueba negativa (nombre invalido O alerta generada): true

@@ -1,0 +1,40 @@
+[2026-03-02 15:03:19] [Prueba3_CarritoVacio] Iniciando prueba: Navegar al carrito y verificar que está vacío
+[2026-03-02 15:03:22] [Prueba3_CarritoVacio] Navegando al carrito: https://www.demoblaze.com/cart.html
+[2026-03-02 15:03:22] [Prueba3_CarritoVacio] Screenshot guardado: screenshots\Prueba3_CarritoVacio_01_carrito_inicial.png
+[2026-03-02 15:03:23] [Prueba3_CarritoVacio] Filas en el carrito al inicio: 6
+[2026-03-02 15:03:23] [Prueba3_CarritoVacio] Botones 'Delete' visibles: 6
+[2026-03-02 15:03:24] [Prueba3_CarritoVacio] Se hizo clic en 'Delete' — inesperado en carrito vacío
+[2026-03-02 15:03:25] [Prueba3_CarritoVacio] Screenshot guardado: screenshots\Prueba3_CarritoVacio_02_resultado_carrito.png
+[2026-03-02 15:03:25] [Prueba3_CarritoVacio] Filas en el carrito al final: 5
+[2026-03-02 15:08:56] [Prueba3_CarritoVacio] Iniciando prueba: Navegar al carrito y verificar comportamiento con carrito vacio
+[2026-03-02 15:08:59] [Prueba3_CarritoVacio] Navegando al carrito: https://www.demoblaze.com/cart.html
+[2026-03-02 15:09:01] [Prueba3_CarritoVacio] Screenshot guardado: screenshots\Prueba3_CarritoVacio_01_carrito_inicial.png
+[2026-03-02 15:09:01] [Prueba3_CarritoVacio] Filas en el carrito al inicio de la prueba: 7
+[2026-03-02 15:09:02] [Prueba3_CarritoVacio] Eliminando item del carrito, intento #1
+[2026-03-02 15:09:03] [Prueba3_CarritoVacio] Eliminando item del carrito, intento #2
+[2026-03-02 15:09:05] [Prueba3_CarritoVacio] Eliminando item del carrito, intento #3
+[2026-03-02 15:09:07] [Prueba3_CarritoVacio] Eliminando item del carrito, intento #4
+[2026-03-02 15:09:08] [Prueba3_CarritoVacio] Eliminando item del carrito, intento #5
+[2026-03-02 15:09:10] [Prueba3_CarritoVacio] Eliminando item del carrito, intento #6
+[2026-03-02 15:09:12] [Prueba3_CarritoVacio] Eliminando item del carrito, intento #7
+[2026-03-02 15:09:13] [Prueba3_CarritoVacio] Eliminando item del carrito, intento #8
+[2026-03-02 15:09:16] [Prueba3_CarritoVacio] Eliminando item del carrito, intento #9
+[2026-03-02 15:09:18] [Prueba3_CarritoVacio] Eliminando item del carrito, intento #10
+[2026-03-02 15:09:22] [Prueba3_CarritoVacio] Eliminando item del carrito, intento #11
+[2026-03-02 15:09:28] [Prueba3_CarritoVacio] No quedan botones 'Delete' — carrito ha quedado vacio
+[2026-03-02 15:09:33] [Prueba3_CarritoVacio] Botones 'Delete' en carrito vacio: 0
+[2026-03-02 15:09:33] [Prueba3_CarritoVacio] CORRECTO: No hay botones 'Delete' cuando el carrito esta vacio
+[2026-03-02 15:09:34] [Prueba3_CarritoVacio] Screenshot guardado: screenshots\Prueba3_CarritoVacio_02_resultado_carrito_vacio.png
+[2026-03-02 15:09:39] [Prueba3_CarritoVacio] Filas en el carrito al final: 0
+[2026-03-02 15:12:21] [Prueba3_CarritoVacio] Iniciando prueba: Navegar al carrito y verificar comportamiento con carrito vacio
+[2026-03-02 15:12:23] [Prueba3_CarritoVacio] Navegando al carrito: https://www.demoblaze.com/cart.html
+[2026-03-02 15:12:25] [Prueba3_CarritoVacio] Screenshot guardado: screenshots\Prueba3_CarritoVacio_01_carrito_inicial.png
+[2026-03-02 15:12:25] [Prueba3_CarritoVacio] Filas en el carrito al inicio de la prueba: 4
+[2026-03-02 15:12:26] [Prueba3_CarritoVacio] Eliminando item del carrito, intento #1
+[2026-03-02 15:12:27] [Prueba3_CarritoVacio] Eliminando item del carrito, intento #2
+[2026-03-02 15:12:29] [Prueba3_CarritoVacio] Eliminando item del carrito, intento #3
+[2026-03-02 15:12:36] [Prueba3_CarritoVacio] No quedan botones 'Delete' — carrito ha quedado vacio
+[2026-03-02 15:12:41] [Prueba3_CarritoVacio] Botones 'Delete' en carrito vacio: 0
+[2026-03-02 15:12:41] [Prueba3_CarritoVacio] CORRECTO: No hay botones 'Delete' cuando el carrito esta vacio
+[2026-03-02 15:12:41] [Prueba3_CarritoVacio] Screenshot guardado: screenshots\Prueba3_CarritoVacio_02_resultado_carrito_vacio.png
+[2026-03-02 15:12:46] [Prueba3_CarritoVacio] Filas en el carrito al final: 0

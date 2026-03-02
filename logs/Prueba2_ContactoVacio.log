@@ -1,0 +1,30 @@
+[2026-03-02 15:03:09] [Prueba2_ContactoVacio] Iniciando prueba: Enviar formulario de contacto sin datos
+[2026-03-02 15:03:13] [Prueba2_ContactoVacio] Página principal cargada
+[2026-03-02 15:03:13] [Prueba2_ContactoVacio] Screenshot guardado: screenshots\Prueba2_ContactoVacio_01_pagina_principal.png
+[2026-03-02 15:03:13] [Prueba2_ContactoVacio] Clic en 'Contact' — modal abierto
+[2026-03-02 15:03:14] [Prueba2_ContactoVacio] Screenshot guardado: screenshots\Prueba2_ContactoVacio_02_modal_abierto.png
+[2026-03-02 15:03:14] [Prueba2_ContactoVacio] Clic en 'Send message' con formulario vacío
+[2026-03-02 15:03:14] [Prueba2_ContactoVacio] Alerta del navegador detectada. Mensaje: Thanks for the message!!
+[2026-03-02 15:03:15] [Prueba2_ContactoVacio] Screenshot guardado: screenshots\Prueba2_ContactoVacio_03_resultado_envio.png
+[2026-03-02 15:03:15] [Prueba2_ContactoVacio] Modal visible después del envío vacío: false
+[2026-03-02 15:03:15] [Prueba2_ContactoVacio] Alerta presente: true | Mensaje: Thanks for the message!!
+[2026-03-02 15:08:47] [Prueba2_ContactoVacio] Iniciando prueba: Enviar formulario de contacto sin datos
+[2026-03-02 15:08:50] [Prueba2_ContactoVacio] Pagina principal cargada
+[2026-03-02 15:08:51] [Prueba2_ContactoVacio] Screenshot guardado: screenshots\Prueba2_ContactoVacio_01_pagina_principal.png
+[2026-03-02 15:08:52] [Prueba2_ContactoVacio] Clic en 'Contact' — modal abierto
+[2026-03-02 15:08:52] [Prueba2_ContactoVacio] Screenshot guardado: screenshots\Prueba2_ContactoVacio_02_modal_abierto.png
+[2026-03-02 15:08:52] [Prueba2_ContactoVacio] Clic en 'Send message' con formulario vacio
+[2026-03-02 15:08:52] [Prueba2_ContactoVacio] Alerta del navegador detectada. Mensaje: Thanks for the message!!
+[2026-03-02 15:08:53] [Prueba2_ContactoVacio] Screenshot guardado: screenshots\Prueba2_ContactoVacio_03_resultado_envio.png
+[2026-03-02 15:08:53] [Prueba2_ContactoVacio] Modal visible despues del envio vacio: false
+[2026-03-02 15:08:53] [Prueba2_ContactoVacio] Alerta presente: true | Mensaje: Thanks for the message!!
+[2026-03-02 15:12:09] [Prueba2_ContactoVacio] Iniciando prueba: Enviar formulario de contacto sin datos
+[2026-03-02 15:12:12] [Prueba2_ContactoVacio] Pagina principal cargada
+[2026-03-02 15:12:13] [Prueba2_ContactoVacio] Screenshot guardado: screenshots\Prueba2_ContactoVacio_01_pagina_principal.png
+[2026-03-02 15:12:14] [Prueba2_ContactoVacio] Clic en 'Contact' — modal abierto
+[2026-03-02 15:12:14] [Prueba2_ContactoVacio] Screenshot guardado: screenshots\Prueba2_ContactoVacio_02_modal_abierto.png
+[2026-03-02 15:12:14] [Prueba2_ContactoVacio] Clic en 'Send message' con formulario vacio
+[2026-03-02 15:12:14] [Prueba2_ContactoVacio] Alerta del navegador detectada. Mensaje: Thanks for the message!!
+[2026-03-02 15:12:17] [Prueba2_ContactoVacio] Screenshot guardado: screenshots\Prueba2_ContactoVacio_03_resultado_envio.png
+[2026-03-02 15:12:17] [Prueba2_ContactoVacio] Modal visible despues del envio vacio: false
+[2026-03-02 15:12:17] [Prueba2_ContactoVacio] Alerta presente: true | Mensaje: Thanks for the message!!
